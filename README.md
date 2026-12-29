@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0035-search-insert-position) |
 | [0283-move-zeroes](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0283-move-zeroes) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0387-first-unique-character-in-a-string](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Queue
 |  |
@@ -139,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0199-binary-tree-right-side-view) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0637-average-of-levels-in-binary-tree) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/vineetprajapati4321-rgb/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
